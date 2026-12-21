@@ -7,3 +7,5 @@ brave.sh
 msedge.sh
 flatpak.sh
 miniconda.sh
+qemukvm.sh
+ibus-unikey.sh

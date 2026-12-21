@@ -1,5 +1,8 @@
 #!/bin/bash
 
 # Install VSCode
-wget https://vscode.download.prss.microsoft.com/dbazure/download/stable/7e7950df89d055b5a378379db9ee14290772148a/code_1.126.0-1782208079_amd64.deb
-sudo apt install ./code_1.126.0-1782208079_amd64.deb
+sudo apt install wget gpg &&
+wget -qO- https://packages.microsoft.com/keys/microsoft.asc | sudo gpg --dearmor -o /usr/share/keyrings/microsoft.gpg
+cp vscode.sources /etc/apt/sources.list.d/
+sudo apt update &&
+sudo apt install code # or code-insiders

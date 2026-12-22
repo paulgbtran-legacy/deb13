@@ -2,6 +2,8 @@
 # BASIC APP INSTALL
 
 # Perform updates before setting up new packages.
+sudo cp sources.list /etc/apt/
+sudo chmod 644 /etc/apt/sources.list
 sudo apt update && sudo apt upgrade
 
 # Remove Debian's preinstalled bloatware
